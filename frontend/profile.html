@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TripMix — профиль пользователя</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">Trip<span>Mix</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a href="index.html">Главная</a>
+<a href="hotels.html">Отели</a>
+<a href="tickets.html">Билеты и развлечения</a>
+<a href="route.html">Карта</a>
+<a href="my-trip.html">Мой план</a>
+<a aria-current="page" href="profile.html">Профиль</a>
+
+</nav>
+<div class="header-actions">
+<a class="button button-outline" href="login.html">Войти</a>
+<a class="button button-primary" href="register.html">Регистрация</a>
+</div>
+</div>
+</header>
+<main class="page-shell">
+<div class="section-heading">
+<div>
+<p class="page-kicker">Личный кабинет</p>
+<h1>Профиль пользователя</h1>
+<p>Управляйте личными данными и просматривайте информацию о своей поездке.</p>
+</div>
+<a class="button button-outline" href="my-trip.html">
+      Мой план поездки
+    </a>
+</div>
+<div class="profile-layout">
+<aside class="profile-sidebar">
+<section class="panel profile-card">
+<div class="profile-avatar" id="profile-avatar">
+          TM
+        </div>
+<p class="eyebrow">Профиль TripMix</p>
+<h2 id="profile-preview-name">
+          Пользователь TripMix
+        </h2>
+<p class="small muted" id="profile-preview-email">
+          Добавьте электронную почту
+        </p>
+<div class="profile-divider"></div>
+<div class="profile-detail-row">
+<span>Город</span>
+<strong id="profile-preview-city">Не указан</strong>
+</div>
+<div class="profile-detail-row">
+<span>Телефон</span>
+<strong id="profile-preview-phone">Не указан</strong>
+</div>
+</section>
+<section class="panel profile-stats">
+<p class="eyebrow">Моя активность</p>
+<div class="profile-stat-row">
+<span>Поездки</span>
+<strong id="profile-stat-trips">0</strong>
+</div>
+<div class="profile-stat-row">
+<span>Выбранные объекты</span>
+<strong id="profile-stat-items">0</strong>
+</div>
+<div class="profile-stat-row">
+<span>Стоимость плана</span>
+<strong id="profile-stat-total">0 ₽</strong>
+</div>
+</section>
+<section class="panel profile-trip-card">
+<p class="eyebrow">Текущая поездка</p>
+<h3 id="profile-trip-title">
+          Пока нет поездок
+        </h3>
+<p class="small muted" id="profile-trip-details">
+          Создайте поездку на главной странице.
+        </p>
+<a class="button button-outline button-wide" href="my-trip.html">
+          Открыть мой план
+        </a>
+</section>
+</aside>
+<section class="profile-main">
+<form class="form-card profile-form" id="profile-form">
+<p class="eyebrow">Личная информация</p>
+<h2>Данные пользователя</h2>
+<p class="small muted">
+          Измените информацию и сохраните её в базе данных TripMix.
+        </p>
+<div class="profile-form-grid">
+<div class="field">
+<label for="profile-name">Имя и фамилия</label>
+<input id="profile-name" maxlength="80" name="name" placeholder="Введите имя" required="" type="text"/>
+</div>
+<div class="field">
+<label for="profile-email">Электронная почта</label>
+<input id="profile-email" maxlength="120" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+<div class="field">
+<label for="profile-phone">Телефон</label>
+<input id="profile-phone" maxlength="25" name="phone" placeholder="Введите номер телефона" type="tel"/>
+</div>
+<div class="field">
+<label for="profile-city">Город проживания</label>
+<input id="profile-city" maxlength="80" name="city" placeholder="Например, Москва" type="text"/>
+</div>
+<div class="field profile-field-wide">
+<label for="profile-style">
+              Предпочтительный тип путешествий
+            </label>
+<select id="profile-style" name="travelStyle">
+<option value="Не выбрано">Не выбрано</option>
+<option value="Культурный отдых">Культурный отдых</option>
+<option value="Пляжный отдых">Пляжный отдых</option>
+<option value="Активный отдых">Активный отдых</option>
+<option value="Городские путешествия">Городские путешествия</option>
+<option value="Семейные поездки">Семейные поездки</option>
+</select>
+</div>
+<div class="field profile-field-wide">
+<label for="profile-about">О себе</label>
+<textarea id="profile-about" maxlength="500" name="about" placeholder="Расскажите немного о своих интересах и предпочтениях"></textarea>
+</div>
+</div>
+<div class="profile-form-footer">
+<p class="form-note" id="profile-save-status">
+            Изменения пока не сохранены.
+          </p>
+<div class="profile-form-actions">
+<button class="button button-quiet" type="reset">
+              Сбросить
+            </button>
+<button class="button button-primary" type="submit">
+              Сохранить изменения
+            </button>
+</div>
+</div>
+</form>
+<section class="panel profile-preferences">
+<p class="eyebrow">Информация</p>
+<h2>Настройки аккаунта</h2>
+<p class="small muted">
+          Данные профиля хранятся на сервере TripMix и доступны после повторного входа в аккаунт.
+        </p>
+</section>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>

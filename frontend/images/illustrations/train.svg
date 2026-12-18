@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Иллюстрация поезда">
+<rect width="640" height="360" rx="24" fill="#f1eef2"/><circle cx="520" cy="74" r="46" fill="#e2dbe5"/>
+<path d="M70 274h500" stroke="#d2c9d6" stroke-width="9" stroke-linecap="round"/>
+<rect x="145" y="94" width="350" height="154" rx="42" fill="#a999ad"/><path d="M190 118h260a18 18 0 0 1 18 18v48H172v-48a18 18 0 0 1 18-18" fill="#fff"/>
+<path d="M198 134h84v40h-84zm102 0h84v40h-84z" fill="#dfe7e5"/><path d="M408 134h42v40h-42z" fill="#dfe7e5"/>
+<path d="M172 193h294" stroke="#87768d" stroke-width="9"/><circle cx="225" cy="250" r="22" fill="#5d5364"/><circle cx="420" cy="250" r="22" fill="#5d5364"/><circle cx="225" cy="250" r="8" fill="#ded6e1"/><circle cx="420" cy="250" r="8" fill="#ded6e1"/>
+<path d="M80 300h480" stroke="#a999ad" stroke-width="4" stroke-dasharray="6 15"/>
+</svg>

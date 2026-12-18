@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Фото отеля будет добавлено">
+<rect width="640" height="360" rx="20" fill="#f1eef2"/><circle cx="500" cy="75" r="52" fill="#e2dbe5"/>
+<rect x="145" y="118" width="350" height="180" rx="18" fill="#d8cedd"/><path d="M125 130L320 48l195 82" fill="#b9aabc" stroke="#87768d" stroke-width="8" stroke-linejoin="round"/>
+<g fill="#fff"><rect x="180" y="154" width="66" height="58" rx="8"/><rect x="287" y="154" width="66" height="58" rx="8"/><rect x="394" y="154" width="66" height="58" rx="8"/></g>
+<rect x="280" y="230" width="80" height="68" rx="8" fill="#87768d"/>
+<text x="320" y="336" text-anchor="middle" fill="#77727b" font-family="Montserrat,Arial,sans-serif" font-size="18">Добавьте фото отеля</text>
+</svg>

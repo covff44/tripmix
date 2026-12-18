@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TripMix — страница отеля</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">Trip<span>Mix</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a href="index.html">Главная</a>
+<a aria-current="page" href="hotels.html">Отели</a>
+<a href="tickets.html">Билеты и развлечения</a>
+<a href="route.html">Карта</a>
+<a href="my-trip.html">Мой план</a>
+<a href="profile.html">Профиль</a>
+</nav>
+<div class="header-actions">
+<a class="button button-outline" href="login.html">Войти</a>
+<a class="button button-primary" href="register.html">Регистрация</a>
+</div>
+</div>
+</header>
+<main class="page-shell">
+<p class="breadcrumbs">
+<a href="index.html">Главная</a> /
+    <a href="hotels.html">Отели</a> /
+    Страница отеля
+  </p>
+<div class="detail-layout">
+<section>
+<p class="page-kicker">Отель · Москва</p>
+<h1>Отель Арбат</h1>
+<p class="card-meta">★ 4,7 · улица Арбат, 20 · Москва</p>
+<div class="gallery hotel-detail-gallery"><div class="detail-photo-wrap has-photo"><img alt="Отель Арбат, Москва" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="900" id="hotel-detail-photo" loading="eager" src="images/hotels/hotel-01.webp" width="1400"/></div></div>
+<div class="detail-copy" style="margin-top:20px">
+<h2>Об отеле</h2>
+<p class="lead">
+          Демонстрационный отель в центральной части Москвы.
+          Адрес, рейтинг и стоимость соответствуют тестовой записи
+          базы данных TripMix.
+        </p>
+<h3>Удобства</h3>
+<ul class="detail-list">
+<li>Бесплатный Wi-Fi</li>
+<li>Круглосуточная стойка</li>
+<li>Завтрак</li>
+<li>Прачечная</li>
+</ul>
+<h3>Расположение</h3>
+<div class="map-placeholder detail-map-visual" style="min-height:180px">
+<span class="map-pin pin-one"><span>1</span></span>
+<span class="map-route"></span>
+</div>
+</div>
+</section>
+<aside class="booking-panel">
+<p class="eyebrow">Добавить в поездку</p>
+<div class="booking-price">8 500 ₽</div>
+<p class="small muted">за одну ночь</p>
+<div class="form-grid">
+<div class="field">
+<label for="checkin">Даты проживания</label>
+<input id="checkin" type="date" value="2027-06-10"/>
+<input aria-label="Дата выезда" type="date" value="2027-06-15"/>
+</div>
+<div class="field">
+<label for="guests">Гости</label>
+<select id="guests">
+<option>2 человека</option>
+<option>1 человек</option>
+<option>3 человека</option>
+</select>
+</div>
+<div class="field">
+<label for="room">Тип номера</label>
+<select id="room">
+<option>Стандартный</option>
+<option>Улучшенный</option>
+</select>
+</div>
+<a class="button button-primary button-wide" href="my-trip.html">
+          Добавить в поездку
+        </a>
+</div>
+<p class="form-note">
+        Бронирование и оплата в прототипе не выполняются.
+      </p>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>

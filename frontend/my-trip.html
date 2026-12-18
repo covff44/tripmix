@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TripMix — мой план поездки</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">Trip<span>Mix</span></a>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="hotels.html">Отели</a>
+      <a href="tickets.html">Билеты и развлечения</a>
+      <a href="route.html">Карта</a>
+      <a href="my-trip.html" aria-current="page">Мой план</a>
+      <a href="profile.html">Профиль</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="button button-outline" href="login.html">Войти</a>
+      <a class="button button-primary" href="register.html">Регистрация</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-shell">
+  <div class="section-heading">
+    <div>
+      <p class="page-kicker">Сохранённые планы</p>
+      <h1>Мой план поездки</h1>
+      <p>Все выбранные варианты в одном месте.</p>
+    </div>
+
+    <a class="button button-primary" href="index.html">
+      + Новая поездка
+    </a>
+  </div>
+
+  <div class="route-layout">
+    <section class="panel">
+      <div class="trip-card">
+        <div>
+          <div class="trip-top">
+            <div>
+              <p class="eyebrow">Сохранённая поездка</p>
+              <h2>Москва</h2>
+              <p class="small muted">
+                10.05.2027 — 14.05.2027 · 2 путешественника
+              </p>
+            </div>
+
+            <a class="button button-outline" href="route.html">
+              Изменить
+            </a>
+          </div>
+
+          <div class="hero-art" style="min-height:115px;margin:12px 0">
+            <span class="art-label">TRAVEL / 01</span>
+            <span class="art-card"></span>
+            <span class="art-card secondary"></span>
+            <span class="art-line"></span>
+            <span class="art-dot"></span>
+          </div>
+
+          <h3>Выбранные услуги</h3>
+
+          <div class="trip-items">
+            <div class="trip-mini">
+              <span>ОТЕЛЬ</span>
+              <strong>Отель Арбат</strong>
+              <span>5 ночей</span>
+              <strong>34 000 ₽</strong>
+            </div>
+
+            <div class="trip-mini">
+              <span>БИЛЕТ</span>
+              <strong>Поезд Санкт-Петербург — Москва</strong>
+              <span>2 билета</span>
+              <strong>8 400 ₽</strong>
+            </div>
+
+            <div class="trip-mini">
+              <span>РАЗВЛЕЧЕНИЕ</span>
+              <strong>Красная площадь</strong>
+              <span>2 участника</span>
+              <strong>0 ₽</strong>
+            </div>
+          </div>
+
+          <h3 style="margin-top:17px">Порядок посещения</h3>
+
+          <div class="route-item">
+            <span class="route-number">1</span>
+
+            <div>
+              <strong>Отель Арбат</strong>
+              <div class="small muted">Место проживания</div>
+            </div>
+
+            <span class="small muted">Отель</span>
+          </div>
+
+          <div class="route-item">
+            <span class="route-number">2</span>
+
+            <div>
+              <strong>Красная площадь</strong>
+              <div class="small muted">Красная площадь</div>
+            </div>
+
+            <span class="small muted">Достопримечательность</span>
+          </div>
+
+          <div class="route-item">
+            <span class="route-number">3</span>
+
+            <div>
+              <strong>Красная площадь</strong>
+              <div class="small muted">Набережная</div>
+            </div>
+
+            <span class="small muted">Достопримечательность</span>
+          </div>
+
+          <a class="button button-outline" href="route.html" style="margin-top:13px">
+            Открыть карту маршрута
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <aside class="summary-panel">
+      <p class="eyebrow">Стоимость поездки</p>
+
+      <div class="summary-total">42 400 ₽</div>
+      <p class="small muted">Предварительная стоимость</p>
+
+      <div class="summary-row">
+        <span>Отель</span>
+        <strong>34 000 ₽</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Билеты</span>
+        <strong>8 400 ₽</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Развлечения</span>
+        <strong>0 ₽</strong>
+      </div>
+
+      <a class="button button-primary button-wide" href="route.html" style="margin-top:14px">
+        Изменить план
+      </a>
+
+      <a class="button button-outline button-wide" href="index.html" style="margin-top:8px">
+        Удалить поездку
+      </a>
+
+      <p class="form-note">
+        Демонстрационные данные соответствуют поездке № 1
+        в базе TripMix. Стоимость предварительная.
+      </p>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>

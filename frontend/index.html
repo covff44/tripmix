@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TripMix — планирование поездки</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">Trip<span>Mix</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a aria-current="page" href="index.html">Главная</a>
+<a href="hotels.html">Отели</a>
+<a href="tickets.html">Билеты и развлечения</a>
+<a href="route.html">Карта</a>
+<a href="my-trip.html">Мой план</a>
+<a href="profile.html">Профиль</a>
+</nav>
+<div class="header-actions">
+<a class="button button-outline" href="login.html">Войти</a>
+<a class="button button-primary" href="register.html">Регистрация</a>
+</div>
+</div>
+</header>
+<main class="page-shell">
+<section class="hero-grid">
+<div class="hero-copy">
+<p class="page-kicker">
+        Планируйте поездки · Путешествуйте свободнее
+      </p>
+<h1>
+        Ваша поездка.<br/>
+        Ваш собственный<br/>
+<span>маршрут.</span>
+</h1>
+<p class="lead">
+        Соберите всё для путешествия в одном месте:
+        отели, билеты и интересные места.
+      </p>
+<div class="hero-art hero-art-home"><img alt="Иллюстрация планирования поездки: чемодан, самолёт и маршрут" decoding="async" height="520" loading="eager" src="images/illustrations/home-travel.svg" width="1100"/></div>
+</div>
+<form action="#" class="form-card hero-form" method="get">
+<p class="eyebrow">Новый маршрут</p>
+<h2>Создать поездку</h2>
+<div class="form-grid">
+<div class="field">
+<label for="destination">Куда направляемся</label>
+<select id="destination" name="destination">
+<option>Москва</option>
+<option>Санкт-Петербург</option>
+<option>Казань</option>
+<option>Нижний Новгород</option>
+<option>Сочи</option>
+<option>Екатеринбург</option>
+<option>Калининград</option>
+<option>Новосибирск</option>
+<option>Владивосток</option>
+<option>Ярославль</option>
+</select>
+</div>
+<div class="form-grid two-col">
+<div class="field">
+<label for="date-from">Дата начала</label>
+<input id="date-from" type="date" value="2027-05-10"/>
+</div>
+<div class="field">
+<label for="date-to">Дата окончания</label>
+<input id="date-to" type="date" value="2027-05-14"/>
+</div>
+</div>
+<div class="field">
+<label for="travellers">Путешественники</label>
+<select id="travellers">
+<option>2 человека</option>
+<option>1 человек</option>
+<option>3 человека</option>
+<option>4 человека</option>
+</select>
+</div>
+<a class="button button-primary button-wide" href="hotels.html">
+          Создать поездку
+        </a>
+</div>
+<p class="form-note">
+        Можно добавить отель, билеты и любые места.
+      </p>
+</form>
+</section>
+</main>
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>

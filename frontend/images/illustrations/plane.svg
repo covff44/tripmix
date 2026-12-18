@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Иллюстрация самолёта">
+<rect width="640" height="360" rx="24" fill="#f1eef2"/><circle cx="500" cy="88" r="58" fill="#e2dbe5"/>
+<path d="M86 236c120-120 210-156 330-156" fill="none" stroke="#c7bccd" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 14"/>
+<g transform="translate(95 70) rotate(-12 230 110)"><path d="M20 134l195-25L316 18l30 8-61 91 169 4 38 26-208 22-62 116-28-4 24-112-161 20z" fill="#fff" stroke="#a999ad" stroke-width="8" stroke-linejoin="round"/><path d="M215 109l100-91 30 8-59 92M287 169l-64 116-28-4 24-113" fill="#d7ceda" stroke="#a999ad" stroke-width="5" stroke-linejoin="round"/></g>
+<circle cx="100" cy="86" r="7" fill="#a999ad"/><circle cx="540" cy="260" r="7" fill="#a999ad"/>
+</svg>

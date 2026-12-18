@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">TripMix — схема маршрута</title><desc id="desc">Пастельная стилизованная карта города с улицами, парками, рекой и линией маршрута.</desc>
+<defs>
+ <pattern id="grid" width="160" height="120" patternUnits="userSpaceOnUse"><path d="M0 0h160v120H0z" fill="#f2eff3"/><path d="M14 15h54v32H14zM88 15h55v32H88zM14 65h54v38H14zM88 65h55v38H88z" fill="#e5dfe8" stroke="#ddd5e1" stroke-width="3"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="1.3"/></filter>
+</defs>
+<rect width="1200" height="720" rx="30" fill="#f5f2f6"/>
+<rect width="1200" height="720" rx="30" fill="url(#grid)"/>
+<path d="M-30 230C180 155 260 290 430 235s255-150 410-74 245 170 405 96v110c-170 73-265-20-414-81s-251 32-416 85S105 310-30 365z" fill="#d9e3e1" opacity=".8"/>
+<path d="M-20 240C170 170 270 285 430 240s258-149 410-74 242 168 400 98" fill="none" stroke="#c6d5d2" stroke-width="5"/>
+<g fill="#e7e1e9" stroke="#d7ceda" stroke-width="3">
+ <rect x="70" y="64" width="190" height="105" rx="18"/><rect x="310" y="76" width="150" height="86" rx="16"/>
+ <rect x="770" y="62" width="190" height="100" rx="18"/><rect x="1005" y="74" width="125" height="105" rx="18"/>
+ <rect x="75" y="450" width="190" height="160" rx="20"/><rect x="310" y="496" width="155" height="100" rx="18"/>
+ <rect x="765" y="480" width="185" height="135" rx="18"/><rect x="1000" y="445" width="140" height="165" rx="18"/>
+</g>
+<g fill="#d8e2d8"><rect x="500" y="45" width="190" height="105" rx="18"/><rect x="500" y="510" width="190" height="105" rx="18"/></g>
+<g fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round">
+ <path d="M-20 410L1210 285"/><path d="M250 -10L480 740"/><path d="M705 -10L635 740"/><path d="M960 -10L1005 740"/><path d="M-20 180L1210 570"/>
+</g>
+<g fill="none" stroke="#d3cbd7" stroke-width="3" stroke-linecap="round">
+ <path d="M-20 410L1210 285"/><path d="M250 -10L480 740"/><path d="M705 -10L635 740"/><path d="M960 -10L1005 740"/><path d="M-20 180L1210 570"/>
+</g>
+<path d="M175 525C255 450 330 455 420 385s140-120 225-85 110 115 205 105 130-75 180-130" fill="none" stroke="#87768d" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 18"/>
+<g fill="#a999ad" opacity=".16"><circle cx="175" cy="525" r="54"/><circle cx="420" cy="385" r="54"/><circle cx="645" cy="300" r="54"/><circle cx="850" cy="405" r="54"/><circle cx="1030" cy="275" r="54"/></g>
+<g font-family="Montserrat,Arial,sans-serif" font-size="24" font-weight="700" fill="#87768d"><text x="80" y="45">СТАРТ</text><text x="1000" y="245">ФИНИШ</text></g>
+</svg>

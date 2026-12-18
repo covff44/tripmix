@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TripMix — каталог отелей</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">Trip<span>Mix</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a href="index.html">Главная</a>
+<a aria-current="page" href="hotels.html">Отели</a>
+<a href="tickets.html">Билеты и развлечения</a>
+<a href="route.html">Карта</a>
+<a href="my-trip.html">Мой план</a>
+<a href="profile.html">Профиль</a>
+</nav>
+<div class="header-actions">
+<a class="button button-outline" href="login.html">Войти</a>
+<a class="button button-primary" href="register.html">Регистрация</a>
+</div>
+</div>
+</header>
+<main class="page-shell">
+<div class="section-heading">
+<div>
+<p class="page-kicker">Размещение</p>
+<h1>Найдите свой отель</h1>
+<p>Демонстрационные варианты из базы TripMix по городам России.</p>
+</div>
+<span class="eyebrow">10 вариантов найдено</span>
+</div>
+<form action="#" class="toolbar" method="get">
+<input aria-label="Поиск отеля" class="search-input" placeholder="Город или название отеля" type="search"/>
+<input aria-label="Дата заезда" class="search-input" type="date" value="2027-06-10"/>
+<input aria-label="Дата выезда" class="search-input" type="date" value="2027-06-15"/>
+<select aria-label="Количество гостей" class="search-input">
+<option>2 человека</option>
+<option>1 человек</option>
+<option>3 человека</option>
+</select>
+<button class="button button-primary" type="submit">
+      Найти отель
+    </button>
+</form>
+<div class="catalog-layout">
+<aside class="filter-panel">
+<h3>Фильтры</h3>
+<div class="filter-group">
+<strong>Цена за ночь</strong>
+<div class="field">
+<input placeholder="От, ₽" type="number" value="2000"/>
+</div>
+<div class="field" style="margin-top:7px">
+<input placeholder="До, ₽" type="number" value="12000"/>
+</div>
+</div>
+<div class="filter-group">
+<strong>Рейтинг</strong>
+<div class="filter-options">
+<label><input type="checkbox"/> 4,5 и выше</label>
+<label><input type="checkbox"/> 4,0 и выше</label>
+</div>
+</div>
+<div class="filter-group">
+<strong>Тип размещения</strong>
+<div class="filter-options">
+<label><input type="checkbox"/> Отель</label>
+<label><input type="checkbox"/> Апартаменты</label>
+<label><input type="checkbox"/> Гостевой дом</label>
+</div>
+</div>
+<button class="button button-primary button-wide" type="button">
+        Применить
+      </button>
+<button class="button button-quiet button-wide" style="margin-top:7px" type="reset">
+        Сбросить
+      </button>
+</aside>
+<section>
+<div class="section-heading">
+<p>Сортировка: <strong>Сначала популярные</strong></p>
+<span class="small muted">10 демонстрационных записей</span>
+</div>
+<div class="product-grid">
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Отель Арбат, Москва" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-01.webp" width="1200"/><span class="placeholder-tag">Москва</span></div>
+<div class="card-body">
+<h3>Отель Арбат</h3>
+<p class="card-meta">Москва · улица Арбат, 20</p>
+<span class="rating">★ 4,7</span>
+<div class="card-bottom">
+<strong class="price">8 500 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=1">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Невский Берег, Санкт-Петербург" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-02.webp" width="1200"/><span class="placeholder-tag">Санкт-Петербург</span></div>
+<div class="card-body">
+<h3>Невский Берег</h3>
+<p class="card-meta">Санкт-Петербург · Невский проспект, 88</p>
+<span class="rating">★ 4,6</span>
+<div class="card-bottom">
+<strong class="price">7 200 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=2">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Казань Центр, Казань" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-03.webp" width="1200"/><span class="placeholder-tag">Казань</span></div>
+<div class="card-body">
+<h3>Казань Центр</h3>
+<p class="card-meta">Казань · улица Баумана, 15</p>
+<span class="rating">★ 4,5</span>
+<div class="card-bottom">
+<strong class="price">5 600 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=3">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Волга Плаза, Нижний Новгород" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-04.webp" width="1200"/><span class="placeholder-tag">Нижний Новгород</span></div>
+<div class="card-body">
+<h3>Волга Плаза</h3>
+<p class="card-meta">Нижний Новгород · улица Большая Покровская, 20</p>
+<span class="rating">★ 4,4</span>
+<div class="card-bottom">
+<strong class="price">5 900 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=4">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Морской Бриз, Сочи" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-05.webp" width="1200"/><span class="placeholder-tag">Сочи</span></div>
+<div class="card-body">
+<h3>Морской Бриз</h3>
+<p class="card-meta">Сочи · Курортный проспект, 75</p>
+<span class="rating">★ 4,5</span>
+<div class="card-bottom">
+<strong class="price">9 100 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=5">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Урал Сити, Екатеринбург" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-06.webp" width="1200"/><span class="placeholder-tag">Екатеринбург</span></div>
+<div class="card-body">
+<h3>Урал Сити</h3>
+<p class="card-meta">Екатеринбург · улица Малышева, 51</p>
+<span class="rating">★ 4,3</span>
+<div class="card-bottom">
+<strong class="price">5 700 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=6">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Янтарный Город, Калининград" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-07.webp" width="1200"/><span class="placeholder-tag">Калининград</span></div>
+<div class="card-body">
+<h3>Янтарный Город</h3>
+<p class="card-meta">Калининград · Ленинский проспект, 45</p>
+<span class="rating">★ 4,4</span>
+<div class="card-bottom">
+<strong class="price">6 400 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=7">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Обь Отель, Новосибирск" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-08.webp" width="1200"/><span class="placeholder-tag">Новосибирск</span></div>
+<div class="card-body">
+<h3>Обь Отель</h3>
+<p class="card-meta">Новосибирск · улица Ленина, 12</p>
+<span class="rating">★ 4,2</span>
+<div class="card-bottom">
+<strong class="price">5 300 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=8">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Тихоокеанский, Владивосток" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-09.webp" width="1200"/><span class="placeholder-tag">Владивосток</span></div>
+<div class="card-body">
+<h3>Тихоокеанский</h3>
+<p class="card-meta">Владивосток · улица Светланская, 21</p>
+<span class="rating">★ 4,5</span>
+<div class="card-bottom">
+<strong class="price">7 800 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=9">Подробнее</a>
+</div>
+</div>
+</article>
+<article class="card">
+<div class="media-placeholder hotel-photo has-photo"><img alt="Золотое Кольцо, Ярославль" data-fallback="images/hotels/hotel-placeholder.svg" decoding="async" height="800" loading="lazy" src="images/hotels/hotel-10.webp" width="1200"/><span class="placeholder-tag">Ярославль</span></div>
+<div class="card-body">
+<h3>Золотое Кольцо</h3>
+<p class="card-meta">Ярославль · улица Свободы, 15</p>
+<span class="rating">★ 4,3</span>
+<div class="card-bottom">
+<strong class="price">5 100 ₽ <span class="small muted">/ ночь</span></strong>
+<a class="button button-outline" href="hotel.html?hotel_id=10">Подробнее</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 180" role="img" aria-labelledby="title desc">
+  <title id="title">Билет и маршрут TripMix</title>
+  <desc id="desc">Минималистичная иллюстрация билета, самолёта, маршрута и точки назначения в фирменных цветах TripMix.</desc>
+  <rect width="1100" height="180" rx="18" fill="#f1eef2"/>
+  <g transform="scale(1 0.65)">
+    <path d="M174 75h302a22 22 0 0 1 22 22v31a24 24 0 0 0 0 48v31a22 22 0 0 1-22 22H174a22 22 0 0 1-22-22v-31a24 24 0 0 0 0-48V97a22 22 0 0 1 22-22Z" fill="#ffffff" stroke="#e3dce5" stroke-width="4"/>
+    <path d="M390 91v144" fill="none" stroke="#d7ceda" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 10"/>
+    <path d="M205 160l91-14 40-31 13 3-18 40 77 9 13 12-94 8-32 44-13-3 9-44-67 4Z" fill="#87768d"/>
+    <rect x="416" y="116" width="48" height="10" rx="5" fill="#a999ad"/>
+    <rect x="416" y="147" width="48" height="10" rx="5" fill="#d7ceda"/>
+    <rect x="416" y="178" width="34" height="10" rx="5" fill="#d7ceda"/>
+    <path d="M535 165c73 0 83-62 160-62h125c49 0 61 34 100 34" fill="none" stroke="#a999ad" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 18"/>
+    <path d="M927 67c-35 0-63 28-63 63 0 45 63 111 63 111s63-66 63-111c0-35-28-63-63-63Z" fill="#a999ad"/>
+    <circle cx="927" cy="130" r="20" fill="#f7f6f7"/>
+  </g>
+</svg>

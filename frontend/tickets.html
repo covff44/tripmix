@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   TripMix &mdash; &bcy;&icy;&lcy;&iecy;&tcy;&ycy; &icy; &rcy;&acy;&zcy;&vcy;&lcy;&iecy;&chcy;&iecy;&ncy;&icy;&yacy;
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css" rel="stylesheet"/>
+  <script defer="" src="script.js">
+  </script>
+ </head>
+ <body>
+  <header class="site-header">
+   <div class="header-inner">
+    <a class="logo" href="index.html">
+     Trip
+     <span>
+      Mix
+     </span>
+    </a>
+    <nav aria-label="&Ocy;&scy;&ncy;&ocy;&vcy;&ncy;&acy;&yacy; &ncy;&acy;&vcy;&icy;&gcy;&acy;&tscy;&icy;&yacy;" class="main-nav">
+     <a href="index.html">
+      &Gcy;&lcy;&acy;&vcy;&ncy;&acy;&yacy;
+     </a>
+     <a href="hotels.html">
+      &Ocy;&tcy;&iecy;&lcy;&icy;
+     </a>
+     <a aria-current="page" href="tickets.html">
+      &Bcy;&icy;&lcy;&iecy;&tcy;&ycy; &icy; &rcy;&acy;&zcy;&vcy;&lcy;&iecy;&chcy;&iecy;&ncy;&icy;&yacy;
+     </a>
+     <a href="route.html">
+      &Kcy;&acy;&rcy;&tcy;&acy;
+     </a>
+     <a href="my-trip.html">
+      &Mcy;&ocy;&jcy; &pcy;&lcy;&acy;&ncy;
+     </a>
+     <a href="profile.html">
+      &Pcy;&rcy;&ocy;&fcy;&icy;&lcy;&softcy;
+     </a>
+    </nav>
+    <div class="header-actions">
+     <a class="button button-outline" href="login.html">
+      &Vcy;&ocy;&jcy;&tcy;&icy;
+     </a>
+     <a class="button button-primary" href="register.html">
+      &Rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&yacy;
+     </a>
+    </div>
+   </div>
+  </header>
+  <main class="page-shell">
+   <div class="section-heading">
+    <div>
+     <p class="page-kicker">
+      &CHcy;&tcy;&ocy; &pcy;&ocy;&scy;&mcy;&ocy;&tcy;&rcy;&iecy;&tcy;&softcy; &icy; &pcy;&ocy;&scy;&iecy;&tcy;&icy;&tcy;&softcy;
+     </p>
+     <h1>
+      &Bcy;&icy;&lcy;&iecy;&tcy;&ycy; &icy; &rcy;&acy;&zcy;&vcy;&lcy;&iecy;&chcy;&iecy;&ncy;&icy;&yacy;
+     </h1>
+     <p>
+      &Bcy;&icy;&lcy;&iecy;&tcy;&ycy; &icy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy; &icy;&zcy; &dcy;&iecy;&mcy;&ocy;&ncy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&ocy;&ncy;&ncy;&ocy;&jcy; &bcy;&acy;&zcy;&ycy; &dcy;&acy;&ncy;&ncy;&ycy;&khcy; &pcy;&ocy; &Rcy;&ocy;&scy;&scy;&icy;&icy;.
+     </p>
+    </div>
+   </div>
+<div class="toolbar">
+    <input aria-label="&Pcy;&ocy;&icy;&scy;&kcy; &pcy;&ocy; &ncy;&acy;&zcy;&vcy;&acy;&ncy;&icy;&yucy;" class="search-input" placeholder="&Pcy;&ocy;&icy;&scy;&kcy; &pcy;&ocy; &ncy;&acy;&zcy;&vcy;&acy;&ncy;&icy;&yucy;" type="search"/>
+    <select aria-label="&Kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&yacy;" class="search-input">
+     <option>
+      &Vcy;&scy;&iecy; &vcy;&acy;&rcy;&icy;&acy;&ncy;&tcy;&ycy;
+     </option>
+     <option>
+      &Bcy;&icy;&lcy;&iecy;&tcy;&ycy;
+     </option>
+     <option>
+      &Rcy;&acy;&zcy;&vcy;&lcy;&iecy;&chcy;&iecy;&ncy;&icy;&yacy;
+     </option>
+    </select>
+    <select aria-label="&Ncy;&acy;&pcy;&rcy;&acy;&vcy;&lcy;&iecy;&ncy;&icy;&iecy;" class="search-input">
+     <option>
+      &Vcy;&scy;&iecy; &gcy;&ocy;&rcy;&ocy;&dcy;&acy;
+     </option>
+     <option>
+      &Mcy;&ocy;&scy;&kcy;&vcy;&acy;
+     </option>
+     <option>
+      &Scy;&acy;&ncy;&kcy;&tcy;-&Pcy;&iecy;&tcy;&iecy;&rcy;&bcy;&ucy;&rcy;&gcy;
+     </option>
+     <option>
+      &Kcy;&acy;&zcy;&acy;&ncy;&softcy;
+     </option>
+     <option>
+      &Ncy;&icy;&zhcy;&ncy;&icy;&jcy; &Ncy;&ocy;&vcy;&gcy;&ocy;&rcy;&ocy;&dcy;
+     </option>
+     <option>
+      &Scy;&ocy;&chcy;&icy;
+     </option>
+     <option>
+      &IEcy;&kcy;&acy;&tcy;&iecy;&rcy;&icy;&ncy;&bcy;&ucy;&rcy;&gcy;
+     </option>
+     <option>
+      &Kcy;&acy;&lcy;&icy;&ncy;&icy;&ncy;&gcy;&rcy;&acy;&dcy;
+     </option>
+     <option>
+      &Ncy;&ocy;&vcy;&ocy;&scy;&icy;&bcy;&icy;&rcy;&scy;&kcy;
+     </option>
+     <option>
+      &Vcy;&lcy;&acy;&dcy;&icy;&vcy;&ocy;&scy;&tcy;&ocy;&kcy;
+     </option>
+     <option>
+      &YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&lcy;&softcy;
+     </option>
+    </select>
+    <a class="button button-primary" href="#catalog">
+     &Ncy;&acy;&jcy;&tcy;&icy;
+    </a>
+   </div>
+   <div class="section-heading">
+    <div>
+     <h2>
+      &Pcy;&ocy;&dcy;&khcy;&ocy;&dcy;&yacy;&shchcy;&icy;&iecy; &vcy;&acy;&rcy;&icy;&acy;&ncy;&tcy;&ycy;
+     </h2>
+     <p>
+      10 &bcy;&icy;&lcy;&iecy;&tcy;&ocy;&vcy; &icy; 10 &rcy;&acy;&zcy;&vcy;&lcy;&iecy;&chcy;&iecy;&ncy;&icy;&jcy; &icy;&zcy; &tcy;&acy;&bcy;&lcy;&icy;&tscy; tickets &icy; activities.
+     </p>
+    </div>
+   </div>
+   <section class="product-grid" id="catalog">
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &pcy;&ocy;&iecy;&zcy;&dcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Rcy;&ZHcy;&Dcy;: &Scy;&acy;&ncy;&kcy;&tcy;-&Pcy;&iecy;&tcy;&iecy;&rcy;&bcy;&ucy;&rcy;&gcy; &mdash; &Mcy;&ocy;&scy;&kcy;&vcy;&acy;
+      </h3>
+      <p class="card-meta">
+       &Pcy;&ocy;&iecy;&zcy;&dcy; &middot; 10.05.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 11:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        4 200 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &pcy;&ocy;&iecy;&zcy;&dcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Rcy;&ZHcy;&Dcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Scy;&acy;&ncy;&kcy;&tcy;-&Pcy;&iecy;&tcy;&iecy;&rcy;&bcy;&ucy;&rcy;&gcy;
+      </h3>
+      <p class="card-meta">
+       &Pcy;&ocy;&iecy;&zcy;&dcy; &middot; 01.06.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 12:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        3 900 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &pcy;&ocy;&iecy;&zcy;&dcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Rcy;&ZHcy;&Dcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Kcy;&acy;&zcy;&acy;&ncy;&softcy;
+      </h3>
+      <p class="card-meta">
+       &Pcy;&ocy;&iecy;&zcy;&dcy; &middot; 10.06.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 19:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        4 600 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &pcy;&ocy;&iecy;&zcy;&dcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Rcy;&ZHcy;&Dcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Ncy;&icy;&zhcy;&ncy;&icy;&jcy; &Ncy;&ocy;&vcy;&gcy;&ocy;&rcy;&ocy;&dcy;
+      </h3>
+      <p class="card-meta">
+       &Pcy;&ocy;&iecy;&zcy;&dcy; &middot; 20.06.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 13:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        1 800 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Acy;&ecy;&rcy;&ocy;&fcy;&lcy;&ocy;&tcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Scy;&ocy;&chcy;&icy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy; &middot; 01.07.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 11:50
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        8 900 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Ucy;&rcy;&acy;&lcy;&softcy;&scy;&kcy;&icy;&iecy; &acy;&vcy;&icy;&acy;&lcy;&icy;&ncy;&icy;&icy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &IEcy;&kcy;&acy;&tcy;&iecy;&rcy;&icy;&ncy;&bcy;&ucy;&rcy;&gcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy; &middot; 10.07.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 09:30
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        7 200 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Acy;&ecy;&rcy;&ocy;&fcy;&lcy;&ocy;&tcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Kcy;&acy;&lcy;&icy;&ncy;&icy;&ncy;&gcy;&rcy;&acy;&dcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy; &middot; 20.07.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 11:10
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        8 100 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       S7 Airlines: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Ncy;&ocy;&vcy;&ocy;&scy;&icy;&bcy;&icy;&rcy;&scy;&kcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy; &middot; 01.08.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 11:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        9 500 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Acy;&ecy;&rcy;&ocy;&fcy;&lcy;&ocy;&tcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &Vcy;&lcy;&acy;&dcy;&icy;&vcy;&ocy;&scy;&tcy;&ocy;&kcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&mcy;&ocy;&lcy;&iocy;&tcy; &middot; 10.08.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 15:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        22 000 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="Векторная иллюстрация билета и маршрута TripMix" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="180" loading="lazy" referrerpolicy="no-referrer" src="images/illustrations/tickets-banner.svg" width="1100"/>
+      <span class="placeholder-tag">
+       &Bcy;&icy;&lcy;&iecy;&tcy; &middot; &pcy;&ocy;&iecy;&zcy;&dcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Rcy;&ZHcy;&Dcy;: &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &mdash; &YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&lcy;&softcy;
+      </h3>
+      <p class="card-meta">
+       &Pcy;&ocy;&iecy;&zcy;&dcy; &middot; 20.08.2027 &middot; &pcy;&rcy;&icy;&bcy;&ycy;&tcy;&icy;&iecy; 12:00
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        1 500 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Kcy;&rcy;&acy;&scy;&ncy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&softcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Red%20Square%20-%20Moscow%202024.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Red Square - Moscow 2024.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&softcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Kcy;&rcy;&acy;&scy;&ncy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&softcy;
+      </h3>
+      <p class="card-meta">
+       &Mcy;&ocy;&scy;&kcy;&vcy;&acy; &middot; &Kcy;&rcy;&acy;&scy;&ncy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&softcy;
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy;
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Gcy;&ocy;&scy;&ucy;&dcy;&acy;&rcy;&scy;&tcy;&vcy;&iecy;&ncy;&ncy;&ycy;&jcy; &Ecy;&rcy;&mcy;&icy;&tcy;&acy;&zhcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Exterior%20of%20Hermitage%20Museum.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Exterior of Hermitage Museum.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Mcy;&ucy;&zcy;&iecy;&jcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Gcy;&ocy;&scy;&ucy;&dcy;&acy;&rcy;&scy;&tcy;&vcy;&iecy;&ncy;&ncy;&ycy;&jcy; &Ecy;&rcy;&mcy;&icy;&tcy;&acy;&zhcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&acy;&ncy;&kcy;&tcy;-&Pcy;&iecy;&tcy;&iecy;&rcy;&bcy;&ucy;&rcy;&gcy; &middot; &Dcy;&vcy;&ocy;&rcy;&tscy;&ocy;&vcy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&softcy;, 2
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        700 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Kcy;&acy;&zcy;&acy;&ncy;&scy;&kcy;&icy;&jcy; &kcy;&rcy;&iecy;&mcy;&lcy;&softcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kazan%20Kremlin.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Kazan Kremlin.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&softcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Kcy;&acy;&zcy;&acy;&ncy;&scy;&kcy;&icy;&jcy; &kcy;&rcy;&iecy;&mcy;&lcy;&softcy;
+      </h3>
+      <p class="card-meta">
+       &Kcy;&acy;&zcy;&acy;&ncy;&softcy; &middot; &tcy;&iecy;&rcy;&rcy;&icy;&tcy;&ocy;&rcy;&icy;&yacy; &Kcy;&acy;&zcy;&acy;&ncy;&scy;&kcy;&ocy;&gcy;&ocy; &kcy;&rcy;&iecy;&mcy;&lcy;&yacy;
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy;
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Ncy;&icy;&zhcy;&iecy;&gcy;&ocy;&rcy;&ocy;&dcy;&scy;&kcy;&icy;&jcy; &kcy;&rcy;&iecy;&mcy;&lcy;&softcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nizhny%20Novgorod%20Kremlin.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Nizhny Novgorod Kremlin.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&softcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Ncy;&icy;&zhcy;&iecy;&gcy;&ocy;&rcy;&ocy;&dcy;&scy;&kcy;&icy;&jcy; &kcy;&rcy;&iecy;&mcy;&lcy;&softcy;
+      </h3>
+      <p class="card-meta">
+       &Ncy;&icy;&zhcy;&ncy;&icy;&jcy; &Ncy;&ocy;&vcy;&gcy;&ocy;&rcy;&ocy;&dcy; &middot; &Kcy;&rcy;&iecy;&mcy;&lcy;&softcy;
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy;
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Scy;&ocy;&chcy;&icy;&ncy;&scy;&kcy;&icy;&jcy; &dcy;&iecy;&ncy;&dcy;&rcy;&acy;&rcy;&icy;&jcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Dendrarium%20Sochi%20main%20entrance.JPG?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Dendrarium Sochi main entrance.JPG" width="1200"/>
+      <span class="placeholder-tag">
+       &Pcy;&acy;&rcy;&kcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Scy;&ocy;&chcy;&icy;&ncy;&scy;&kcy;&icy;&jcy; &dcy;&iecy;&ncy;&dcy;&rcy;&acy;&rcy;&icy;&jcy;
+      </h3>
+      <p class="card-meta">
+       &Scy;&ocy;&chcy;&icy; &middot; &Kcy;&ucy;&rcy;&ocy;&rcy;&tcy;&ncy;&ycy;&jcy; &pcy;&rcy;&ocy;&scy;&pcy;&iecy;&kcy;&tcy;, 74
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        500 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&KHcy;&rcy;&acy;&mcy; &ncy;&acy; &Kcy;&rcy;&ocy;&vcy;&icy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Church%20on%20the%20Blood%2C%20Yekaterinburg%20%281%29.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Church on the Blood, Yekaterinburg (1).jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&softcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &KHcy;&rcy;&acy;&mcy; &ncy;&acy; &Kcy;&rcy;&ocy;&vcy;&icy;
+      </h3>
+      <p class="card-meta">
+       &IEcy;&kcy;&acy;&tcy;&iecy;&rcy;&icy;&ncy;&bcy;&ucy;&rcy;&gcy; &middot; &ucy;&lcy;&icy;&tscy;&acy; &TScy;&acy;&rcy;&scy;&kcy;&acy;&yacy;, 10
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy;
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Mcy;&ucy;&zcy;&iecy;&jcy; &Mcy;&icy;&rcy;&ocy;&vcy;&ocy;&gcy;&ocy; &ocy;&kcy;&iecy;&acy;&ncy;&acy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://visit-kaliningrad.ru/upload/medialibrary/584/m32zkj6s0o2yhg0c39a3nsej37tcpv6v/Muzey-Mirovogo-okeana_stroyashchiysya-korpus-Planeta-Okean-_1_.jpg" title="&Fcy;&ocy;&tcy;&ocy;: &Tcy;&ucy;&rcy;&icy;&scy;&tcy;&icy;&chcy;&iecy;&scy;&kcy;&icy;&jcy; &tscy;&iecy;&ncy;&tcy;&rcy; &Kcy;&acy;&lcy;&icy;&ncy;&icy;&ncy;&gcy;&rcy;&acy;&dcy;&acy;" width="1200"/>
+      <span class="placeholder-tag">
+       &Mcy;&ucy;&zcy;&iecy;&jcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Mcy;&ucy;&zcy;&iecy;&jcy; &Mcy;&icy;&rcy;&ocy;&vcy;&ocy;&gcy;&ocy; &ocy;&kcy;&iecy;&acy;&ncy;&acy;
+      </h3>
+      <p class="card-meta">
+       &Kcy;&acy;&lcy;&icy;&ncy;&icy;&ncy;&gcy;&rcy;&acy;&dcy; &middot; &ncy;&acy;&bcy;&iecy;&rcy;&iecy;&zhcy;&ncy;&acy;&yacy; &Pcy;&iecy;&tcy;&rcy;&acy; &Vcy;&iecy;&lcy;&icy;&kcy;&ocy;&gcy;&ocy;, 1
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        600 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Ncy;&ocy;&vcy;&ocy;&scy;&icy;&bcy;&icy;&rcy;&scy;&kcy;&icy;&jcy; &zcy;&ocy;&ocy;&pcy;&acy;&rcy;&kcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Entrance%20to%20the%20Novosibirsk%20Zoo.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Entrance to the Novosibirsk Zoo.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Pcy;&acy;&rcy;&kcy; &icy; &zcy;&ocy;&ocy;&pcy;&acy;&rcy;&kcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Ncy;&ocy;&vcy;&ocy;&scy;&icy;&bcy;&icy;&rcy;&scy;&kcy;&icy;&jcy; &zcy;&ocy;&ocy;&pcy;&acy;&rcy;&kcy;
+      </h3>
+      <p class="card-meta">
+       &Ncy;&ocy;&vcy;&ocy;&scy;&icy;&bcy;&icy;&rcy;&scy;&kcy; &middot; &ucy;&lcy;&icy;&tscy;&acy; &Tcy;&icy;&mcy;&icy;&rcy;&yacy;&zcy;&iecy;&vcy;&acy;, 71/1
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        500 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&Scy;&mcy;&ocy;&tcy;&rcy;&ocy;&vcy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&kcy;&acy; &Ocy;&rcy;&lcy;&icy;&ncy;&ocy;&iecy; &gcy;&ncy;&iecy;&zcy;&dcy;&ocy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/Eagle%27s%20Nest%20panorama%2C%20Vladivostok%20%2822076581422%29.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; Eagle's Nest panorama, Vladivostok (22076581422).jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Scy;&mcy;&ocy;&tcy;&rcy;&ocy;&vcy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&kcy;&acy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &Scy;&mcy;&ocy;&tcy;&rcy;&ocy;&vcy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&kcy;&acy; &Ocy;&rcy;&lcy;&icy;&ncy;&ocy;&iecy; &gcy;&ncy;&iecy;&zcy;&dcy;&ocy;
+      </h3>
+      <p class="card-meta">
+       &Vcy;&lcy;&acy;&dcy;&icy;&vcy;&ocy;&scy;&tcy;&ocy;&kcy; &middot; &scy;&ocy;&pcy;&kcy;&acy; &Ocy;&rcy;&lcy;&icy;&ncy;&ocy;&iecy; &gcy;&ncy;&iecy;&zcy;&dcy;&ocy;
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy;
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <div class="media-placeholder small-media has-photo">
+      <img alt="&YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&scy;&kcy;&icy;&jcy; &mcy;&ucy;&zcy;&iecy;&jcy;-&zcy;&acy;&pcy;&ocy;&vcy;&iecy;&dcy;&ncy;&icy;&kcy;, &fcy;&ocy;&tcy;&ocy;&gcy;&rcy;&acy;&fcy;&icy;&yacy; &dcy;&ocy;&scy;&tcy;&ocy;&pcy;&rcy;&icy;&mcy;&iecy;&chcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&scy;&tcy;&icy;" data-fallback="images/illustrations/activity-placeholder.svg" decoding="async" height="800" loading="lazy" referrerpolicy="no-referrer" src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9D%D0%B0%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BC%D1%83%D0%B7%D0%B5%D1%8F-%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?width=1280" title="&Fcy;&ocy;&tcy;&ocy;: Wikimedia Commons &mdash; &Ncy;&acy; &tcy;&iecy;&rcy;&rcy;&icy;&tcy;&ocy;&rcy;&icy;&icy; &YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&scy;&kcy;&ocy;&gcy;&ocy; &mcy;&ucy;&zcy;&iecy;&yacy;-&zcy;&acy;&pcy;&ocy;&vcy;&iecy;&dcy;&ncy;&icy;&kcy;&acy;.jpg" width="1200"/>
+      <span class="placeholder-tag">
+       &Mcy;&ucy;&zcy;&iecy;&jcy;
+      </span>
+     </div>
+     <div class="card-body">
+      <h3>
+       &YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&scy;&kcy;&icy;&jcy; &mcy;&ucy;&zcy;&iecy;&jcy;-&zcy;&acy;&pcy;&ocy;&vcy;&iecy;&dcy;&ncy;&icy;&kcy;
+      </h3>
+      <p class="card-meta">
+       &YAcy;&rcy;&ocy;&scy;&lcy;&acy;&vcy;&lcy;&softcy; &middot; &Bcy;&ocy;&gcy;&ocy;&yacy;&vcy;&lcy;&iecy;&ncy;&scy;&kcy;&acy;&yacy; &pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&softcy;, 25
+      </p>
+      <div class="card-bottom">
+       <strong class="price">
+        400 ₽
+       </strong>
+       <a class="button button-outline" href="my-trip.html">
+        &Dcy;&ocy;&bcy;&acy;&vcy;&icy;&tcy;&softcy; &vcy; &pcy;&ocy;&iecy;&zcy;&dcy;&kcy;&ucy;
+       </a>
+      </div>
+     </div>
+    </article>
+   </section>
+  </main>
+  <footer class="site-footer">
+   TripMix &middot; &Pcy;&lcy;&acy;&ncy;&icy;&rcy;&ocy;&vcy;&shchcy;&icy;&kcy; &pcy;&ucy;&tcy;&iecy;&shcy;&iecy;&scy;&tcy;&vcy;&icy;&jcy;
+  </footer>
+ </body>
+</html>

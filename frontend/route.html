@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TripMix — карта и маршрут</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Библиотека Leaflet для отображения интерактивной карты -->
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<link href="styles.css" rel="stylesheet"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html">Trip<span>Mix</span></a>
+<nav aria-label="Основная навигация" class="main-nav">
+<a href="index.html">Главная</a>
+<a href="hotels.html">Отели</a>
+<a href="tickets.html">Билеты и развлечения</a>
+<a aria-current="page" href="route.html">Карта</a>
+<a href="my-trip.html">Мой план</a>
+<a href="profile.html">Профиль</a>
+</nav>
+<div class="header-actions">
+<a class="button button-outline" href="login.html">Войти</a>
+<a class="button button-primary" href="register.html">Регистрация</a>
+</div>
+</div>
+</header>
+<main class="page-shell">
+<div class="section-heading">
+<div>
+<p class="page-kicker">Ваш маршрут</p>
+<h1>Карта поездки</h1>
+<p>
+        Точки маршрута загружаются из базы данных и могут быть перемещены в нужном порядке.
+      </p>
+</div>
+<a class="button button-outline" href="hotels.html">
+      Добавить объект
+    </a>
+</div>
+<div class="route-layout">
+<div id="route-map" class="route-map-visual"></div>
+<aside class="panel route-list">
+<div class="section-heading">
+<div>
+<h2>Точки маршрута</h2>
+<p>1 место</p>
+</div>
+<span class="eyebrow">Москва</span>
+</div>
+<div class="route-item">
+<span class="route-number">1</span>
+<div>
+<strong>Отель Арбат</strong>
+<div class="small muted">Начальная точка · улица Арбат, 20</div>
+</div>
+<div class="route-controls">
+<button aria-label="Переместить вверх" class="button" type="button">↑</button>
+<button aria-label="Переместить вниз" class="button" type="button">↓</button>
+</div>
+</div>
+<a class="button button-outline button-wide" href="tickets.html" style="margin-top:12px">
+        + Добавить место
+      </a>
+<div class="summary-row">
+<span>Примерное расстояние</span>
+<strong>0 км</strong>
+</div>
+<div class="summary-row">
+<span>Время в пути</span>
+<strong>—</strong>
+</div>
+<a class="button button-primary button-wide" href="my-trip.html" style="margin-top:12px">
+        Сохранить маршрут
+      </a>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+  TripMix · Планировщик путешествий
+</footer>
+</body>
+</html>
